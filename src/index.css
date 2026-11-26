@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --zurely-green-dark: #0b6b3a;
+    --zurely-green: #2dcc70;
+    --zurely-green-hover: #28b463;
+    --zurely-green-tint: #eaf4ee;
+    --zurely-ink: #10365c;
+    --zurely-nav: #33475b;
+    --zurely-body: #55677a;
+    --zurely-muted: #6b7a87;
+    --zurely-line: #e9eeeb;
+    --zurely-line-strong: #d6deda;
+    --zurely-panel: #f2f5f3;
+    --zurely-panel-soft: #f6f8f7;
+    --zurely-blue: #1548aa;
+    --zurely-red: #d14343;
+    --font-sans: 'Plus Jakarta Sans', Helvetica, Arial, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: var(--zurely-body);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-sans);
+    color: var(--zurely-ink);
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-modal-root {
+    position: static !important;
+    inset: auto !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  .print-modal-card {
+    max-height: none !important;
+    max-width: 100% !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  .print-modal-body {
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+}
