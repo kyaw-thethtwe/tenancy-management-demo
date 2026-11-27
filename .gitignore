@@ -1,35 +1,36 @@
 # Dependencies
-node_modules/
+/node_modules
+/.pnp
+.pnp.*
 
-# Build output
-dist/
-build/
-server.js
+# Next.js build output
+/.next/
+/out/
+/build
+next-env.d.ts
 *.tsbuildinfo
 
-# Environment variables (API keys live in .env.local)
-.env
-.env.*
+# Testing
+/coverage
+
+# Environment variables
+.env*
 !.env.example
 
 # Logs
-logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-bun-debug.log*
+.pnpm-debug.log*
 
-# Caches
-.cache/
-.vite/
-.eslintcache
-coverage/
+# Deploys
+.vercel
 
 # OS files
 .DS_Store
 Thumbs.db
+*.pem
 
 # Editor / IDE
 .vscode/*
